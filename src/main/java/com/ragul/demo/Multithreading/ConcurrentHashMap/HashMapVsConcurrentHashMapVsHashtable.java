@@ -1,6 +1,5 @@
-package com.ragul.demo.Multithreading;
+package com.ragul.demo.Multithreading.ConcurrentHashMap;
 
-import java.util.Collections;
 import java.util.HashMap;
 import java.util.Hashtable;
 import java.util.Map;
@@ -30,7 +29,7 @@ public class HashMapVsConcurrentHashMapVsHashtable {
         map.keySet().stream().forEach(x -> System.out.print(x + " " + map.get(x)+"   "));
         System.out.println();
 
-        //SOLUTION 2 - Use ConcurrentHashMap - uses segment level lock for better concurrency
+        //SOLUTION 2 - Use ConcurrentHashMap - uses bucket level lock for better concurrency
         Map<Integer, Integer> cMap = new ConcurrentHashMap<>();
         cMap.put(11, 11);
         cMap.put(12, 12);

@@ -1,4 +1,4 @@
-package com.ragul.demo.problems.tier1.multithreading.semaphoresamepattern;
+package com.ragul.demo.problems.tier1.multithreading.semaphoresamepattern.ProducerConsumer;
 
 import java.util.LinkedList;
 import java.util.Queue;

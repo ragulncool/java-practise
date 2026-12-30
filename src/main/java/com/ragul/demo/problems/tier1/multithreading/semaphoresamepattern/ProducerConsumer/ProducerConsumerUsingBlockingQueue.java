@@ -1,4 +1,4 @@
-package com.ragul.demo.problems.tier1.multithreading.semaphoresamepattern;
+package com.ragul.demo.problems.tier1.multithreading.semaphoresamepattern.ProducerConsumer;
 
 import java.util.concurrent.ArrayBlockingQueue;
 import java.util.concurrent.BlockingQueue;
@@ -18,6 +18,7 @@ public class ProducerConsumerUsingBlockingQueue {
                     System.out.println("Produced: " + i);
                 } catch (InterruptedException e) {
                     Thread.currentThread().interrupt();
+                    return;
                 }
             }
         });
@@ -29,6 +30,7 @@ public class ProducerConsumerUsingBlockingQueue {
                     System.out.println("Consumed: " + item);
                 } catch (InterruptedException e) {
                     Thread.currentThread().interrupt();
+                    return;
                 }
             }
         });

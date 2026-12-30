@@ -2,7 +2,9 @@ package com.ragul.demo.problems.tier1.multithreading.semaphoresamepattern.oddeve
 
 import java.util.concurrent.Semaphore;
 
-public class trialwith1semaphore {
+//Your understanding is partially correct, but the actual problem with your single-semaphore implementation
+// is that it can produce an unpredictable order, including consecutive odd or even numbers.
+public class trialwith1semaphore_willnotwork_forUnderstanding {
     //problem with single sempahore apparoach is it doesnt guarantee order
     //all t1 will execute then t2
 
