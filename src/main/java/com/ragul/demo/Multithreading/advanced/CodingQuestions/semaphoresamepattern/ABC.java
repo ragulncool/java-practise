@@ -1,4 +1,4 @@
-package com.ragul.demo.problems.tier1.multithreading.semaphoresamepattern;
+package com.ragul.demo.Multithreading.advanced.CodingQuestions.semaphoresamepattern;
 
 import java.util.concurrent.Semaphore;
 
